@@ -1,0 +1,6 @@
+print("-------------------------------")
+print("Perigo: Célula em inicialização")
+print("-------------------------------")
+print("Ligando exaustor de gases...")
+print("Energizando braço robótico...")
+print("Aguardando comando de start do operador")
